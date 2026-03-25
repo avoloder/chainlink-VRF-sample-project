@@ -1,0 +1,29 @@
+{
+  "name": "ants-challenge-boilerplate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ants Challenge Bolilerplate",
+  "license": "MIT",
+  "contributors": [],
+  "scripts": {
+    "build": "forge build",
+    "build:optimized": "FOUNDRY_PROFILE=optimized forge build",
+    "coverage": "forge coverage --report summary --report lcov --match-path 'test/unit/*'",
+    "deploy:sepolia": "bash -c 'source .env && forge script Deploy --rpc-url $SEPOLIA_RPC --account $SEPOLIA_DEPLOYER_NAME --broadcast --verify --chain sepolia -vvvvv'",
+    "test": "forge test -vvv"
+  },
+
+  "dependencies": {
+    "@chainlink/contracts": "1.4.0"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "19.3.0",
+    "@commitlint/config-conventional": "19.2.2",
+    "@openzeppelin/contracts": "5.0.2",
+    "forge-std": "github:foundry-rs/forge-std#1.9.2",
+    "husky": ">=9",
+    "lint-staged": ">=10",
+    "solhint-community": "4.0.0",
+    "sort-package-json": "2.10.0"
+  }
+}
